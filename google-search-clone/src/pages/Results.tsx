@@ -13,6 +13,7 @@ const mockResults = [
     snippet: "Vite is a fast development build tool for modern web projects.",
   },
 ];
+//Since you don’t have a real API connected yet, this array acts as fake search results — just example data you can use to test your layout.
 
 export default function Results() {
   const query = useSearchStore((state) => state.query);
@@ -26,3 +27,5 @@ export default function Results() {
     </div>
   );
 }
+//setQuery(input) saves it,then the app navigates to results
+//n this page shows "search results for:your search term"
